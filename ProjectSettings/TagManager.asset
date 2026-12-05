@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -41,3 +41,24 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 1636068339
+    locked: 0
+  - name: Ground
+    uniqueID: 2518575547
+    locked: 0
+  - name: Holes
+    uniqueID: 560242251
+    locked: 0
+  - name: Obstacles
+    uniqueID: 1943408303
+    locked: 0
+  - name: Cats
+    uniqueID: 1052427329
+    locked: 0
+  - name: Effects
+    uniqueID: 1879560271
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
